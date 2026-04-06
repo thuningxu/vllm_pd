@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+.hf/
+.codex
+logs/
+run/
+__pycache__/
+*.pyc
+*.swp
